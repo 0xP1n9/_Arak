@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arak.PLL", "Arak.PLL\Arak.PLL.csproj", "{300B833F-B0D9-4D2D-A7EC-ECEEECBEDDDF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arak.DAL", "Arak.DAL\Arak.DAL.csproj", "{FE959C45-3903-4BA1-9DD2-FC39DB29057F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{300B833F-B0D9-4D2D-A7EC-ECEEECBEDDDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{300B833F-B0D9-4D2D-A7EC-ECEEECBEDDDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{300B833F-B0D9-4D2D-A7EC-ECEEECBEDDDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{300B833F-B0D9-4D2D-A7EC-ECEEECBEDDDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE959C45-3903-4BA1-9DD2-FC39DB29057F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE959C45-3903-4BA1-9DD2-FC39DB29057F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE959C45-3903-4BA1-9DD2-FC39DB29057F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE959C45-3903-4BA1-9DD2-FC39DB29057F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBF60DB1-A2F5-476E-8B9B-13168AE16BE5}
+	EndGlobalSection
+EndGlobal
